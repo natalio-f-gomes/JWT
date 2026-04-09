@@ -1,0 +1,47 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="asgiref" />
+          <option value="astroid" />
+          <option value="certifi" />
+          <option value="cffi" />
+          <option value="charset-normalizer" />
+          <option value="dill" />
+          <option value="idna" />
+          <option value="iniconfig" />
+          <option value="isort" />
+          <option value="mccabe" />
+          <option value="numpy" />
+          <option value="packaging" />
+          <option value="platformdirs" />
+          <option value="pluggy" />
+          <option value="pycparser" />
+          <option value="Pygments" />
+          <option value="pylint" />
+          <option value="pylint-venv" />
+          <option value="pytest" />
+          <option value="python-dotenv" />
+          <option value="requests" />
+          <option value="scipy" />
+          <option value="sounddevice" />
+          <option value="spicy" />
+          <option value="sqlparse" />
+          <option value="srt" />
+          <option value="tomlkit" />
+          <option value="tqdm" />
+          <option value="urllib3" />
+          <option value="vosk" />
+          <option value="websockets" />
+          <option value="Django" />
+          <option value="image" />
+          <option value="pillow" />
+          <option value="six" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="SqlNoDataSourceInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+  </profile>
+</component>
